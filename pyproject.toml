@@ -1,0 +1,22 @@
+[project]
+name = "comfyui-fl-penguinvl"
+description = "FL PenguinVL - Vision-Language Model nodes for ComfyUI. Query images and videos with natural language using Tencent's Penguin-VL (2B/8B). Supports OCR, document analysis, visual QA, dense captioning, and more."
+version = "1.0.0"
+license = {text = "Apache-2.0"}
+dependencies = [
+    "torch>=2.5.0",
+    "transformers>=4.40.0",
+    "huggingface_hub>=0.20.0",
+    "accelerate>=0.26.0",
+    "safetensors>=0.4.0",
+    "Pillow>=9.0.0",
+    "numpy>=1.20.0",
+]
+
+[project.urls]
+Repository = "https://github.com/filliptm/comfyui-fl-penguinvl"
+
+[tool.comfy]
+PublisherId = "machinedelusions"
+DisplayName = "FL PenguinVL"
+Icon = ""

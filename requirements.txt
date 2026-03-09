@@ -1,0 +1,21 @@
+# FL PenguinVL Requirements
+# Vision-Language Model nodes using Penguin-VL (Tencent)
+
+# Core ML frameworks
+torch>=2.5.0
+
+# Model loading and inference
+transformers>=4.40.0
+huggingface_hub>=0.20.0
+accelerate>=0.26.0
+safetensors>=0.4.0
+
+# Image processing
+Pillow>=9.0.0
+numpy>=1.20.0
+
+# Video processing (required by processor)
+ffmpeg-python>=0.2.0
+
+# Optional: 4-bit quantization for reduced VRAM
+# bitsandbytes>=0.41.0
